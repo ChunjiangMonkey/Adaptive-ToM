@@ -1,0 +1,11 @@
+
+overcooked/model
+/staghut_game
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Byte-compiled / optimized / DLL files
+*.pyc
