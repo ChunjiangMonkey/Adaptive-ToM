@@ -1,10 +1,12 @@
+
+
 # Adaptive Theory of Mind for LLM-based Multi-Agent Coordination
 
 This project is the code implementation of the paper Adaptive Theory of Mind for LLM-based Multi-Agent Coordination. It implements 0/1/2-order ToM agents and Adaptive ToM agents, and
 provides batch experiment scripts and result-analysis scripts. The project includes experiments implemented in the following three environments:
 
 - Coordination Game (`coordination_game`)
-- Grid World Navigation (`grid_world`)
+- Grid World Navigation (`gird_world`)
 - Overcooked Environment (`overcooked`)
 
 ## Environment Setup
@@ -48,7 +50,7 @@ Set the LLM API configurations in the following three files:
 
   - `action.csv`: actions of both players for each round
   - `player*_prediction_vs_true_action.csv`: predicted partner
-        actions vs. real partner actions (extra output for 0/1/2-order
+        actions vs. real partner actions (extra output for 0/1/2-order
         ToM and Adaptive ToM agents)
 
 - **Result analysis:**
